@@ -64,6 +64,7 @@ In this analysis, I aimed to determine what factors contributed to film populari
 
 ### Q1: Has the quality of movies increased over time or is there an unmatched peak throughout the decades?
 
+![A bar chart displaying the number of movies in the top 250 films from each decade](images/top_decades.png)
 
 
 **Key Finding:** 
@@ -72,15 +73,30 @@ In this analysis, I aimed to determine what factors contributed to film populari
 
 ### Q2: How has the average length of movies in the top 250 changed over time?
 
+![A line graph displaying points from each decade with their average runtimes](images/runtime_vs_decade.png)
 
 
-
-**Key Finding:** .
+**Key Finding:** 
 
 ---
 
 ### Q3: What are the most popular genres in the 90s, 2000s, 2010s, and 2020s, respectively?
 
+90s:
+<br>
+![Drill down of 90s genres](images/90s.png)
+
+2000s:
+<br>
+![Drill down of 2000s genres](images/2000s.png)
+
+2010s:
+<br>
+![Drill down of 2010s genres](images/2010s.png)
+
+2020s:
+<br>
+![Drill down of 2020s genres](images/2020s.png)
 
 **Key Finding:** 
 
@@ -89,6 +105,13 @@ In this analysis, I aimed to determine what factors contributed to film populari
 ### Q4: What topics were the 1940s audience interested in? Have interests changed in the modern age? 
 
 
+2020s:
+<br>
+![Drill down of 2020s interests](images/2020s_interests.png)
+
+1940s:
+<br>
+![Drill down of 1940s interests](images/1940s_interests.png)
 
 **Key Finding:** 
 
@@ -99,7 +122,7 @@ In this analysis, I aimed to determine what factors contributed to film populari
 
 ### Q1: Do content ratings have any correlation with film earnings?
 
-
+![Bar graph displaying average gross earnings by content rating](images/gross_content_rating.png)
 
 **Key Finding:** 
 
@@ -107,20 +130,23 @@ In this analysis, I aimed to determine what factors contributed to film populari
 
 ### Q2: Which genres are associated with the highest-rated films?
 
+![Bar graph displaying average rating by genre](images/genre_rating.png)
 
 **Key Finding:** 
+
 ---
 
 ### Q3: Are critic tastes aligned with audience tastes?
 
-
+![A table displaying consensus index and overall audience ratings](images/audience_consensus.png)
 
 **Key Finding:** 
+
 ---
 
 ### Q4: Do people prefer longer movies or short movies?
 
-
+![Pie chart displaying movie runtime categories organized by average rating](images/runtime_rating.png)
 
 **Key Finding:** 
 
@@ -130,7 +156,7 @@ In this analysis, I aimed to determine what factors contributed to film populari
 
 ### Q1: Which movie had the highest budget relative to the time it was made?
 
-
+![A card displaying the movie with the highest inflation-adjusted budget](images/top_budget.png)
 
 **Key Finding:** 
 
@@ -138,6 +164,7 @@ In this analysis, I aimed to determine what factors contributed to film populari
 
 ### Q2: Do longer movies typically have higher budgets? 
 
+![A scatter plot displaying runtime length compared with average budget](images/runtime_vs_budget.png)
 
 **Key Finding:** 
 
@@ -145,7 +172,7 @@ In this analysis, I aimed to determine what factors contributed to film populari
 
 ### Q3: Do movies with a higher budget perform better than those with low budgets?
 
-
+![A table displaying film titles, their budget, and their profit ratio](images/profit_ratios.png)
 
 **Key Finding:** 
 
@@ -153,13 +180,43 @@ In this analysis, I aimed to determine what factors contributed to film populari
 
 ### Q4: Which genres are associated with high budgets?
 
-
+![A bar chart displaying genres ranked by their average budget](images/budget_by_genre.png)
 
 **Key Finding:** 
 
 ---
 
 ## General Movie Stats
+
+### Q1: Which movie has the most spoken languages?
+
+![A card displaying the film with the most spoken languages](images/top_languages.png)
+
+**Key Finding:** 
+
+---
+
+### Q2: Which country contributes the most to the top 250? 
+
+![Bar chart displaying various countries and how many films they were involved in producing](images/top_countries.png)
+
+**Key Finding:** 
+
+---
+
+### Q3: What are the top genres among the top 250 films?
+
+![Bar chart displaying genres and the number of films they comprise](images/top_genres.png)
+
+**Key Finding:** 
+
+---
+
+### Q4: How is film length distributed in the top 250 films?
+
+![Pie chart displaying movie runtime categories ranked by percentage of films](images/runtime_ratios.png)
+
+**Key Finding:** 
 
 ---
 
