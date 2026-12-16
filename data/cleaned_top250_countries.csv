@@ -1,0 +1,390 @@
+,primaryTitle,countriesOfOrigin
+0,The Shawshank Redemption,US
+1,The Godfather,US
+2,The Dark Knight,US
+2,The Dark Knight,GB
+3,The Godfather Part II,US
+4,The Lord of the Rings: The Return of the King,NZ
+4,The Lord of the Rings: The Return of the King,US
+5,12 Angry Men,US
+6,Schindler's List,US
+7,The Lord of the Rings: The Fellowship of the Ring,NZ
+7,The Lord of the Rings: The Fellowship of the Ring,US
+7,The Lord of the Rings: The Fellowship of the Ring,GB
+8,Pulp Fiction,US
+9,The Lord of the Rings: The Two Towers,NZ
+9,The Lord of the Rings: The Two Towers,US
+10,"The Good, the Bad and the Ugly",IT
+10,"The Good, the Bad and the Ugly",ES
+10,"The Good, the Bad and the Ugly",US
+11,Forrest Gump,US
+12,Inception,US
+12,Inception,GB
+13,Fight Club,DE
+13,Fight Club,US
+14,Star Wars: Episode V - The Empire Strikes Back,US
+15,The Matrix,US
+15,The Matrix,AU
+16,Interstellar,US
+16,Interstellar,GB
+16,Interstellar,CA
+17,GoodFellas,US
+18,One Flew Over the Cuckoo's Nest,US
+19,Seven,US
+20,It's a Wonderful Life,US
+21,The Silence of the Lambs,US
+22,Saving Private Ryan,US
+23,Seven Samurai,JP
+24,The Green Mile,US
+25,City of God,BR
+25,City of God,FR
+26,Life Is Beautiful,IT
+27,Terminator 2: Judgment Day,US
+27,Terminator 2: Judgment Day,FR
+28,Back to the Future,US
+29,Star Wars: Episode IV - A New Hope,US
+30,Spirited Away,JP
+30,Spirited Away,US
+31,Gladiator,US
+31,Gladiator,GB
+31,Gladiator,MT
+31,Gladiator,MA
+32,The Pianist,FR
+32,The Pianist,PL
+32,The Pianist,DE
+32,The Pianist,GB
+32,The Pianist,US
+33,Kill Bill: The Whole Bloody Affair,US
+34,Parasite,KR
+35,Grave of the Fireflies,JP
+35,Grave of the Fireflies,US
+36,Harakiri,JP
+37,The Lion King,US
+38,Psycho,US
+39,The Departed,US
+39,The Departed,HK
+40,Whiplash,US
+41,The Prestige,GB
+41,The Prestige,US
+42,American History X,US
+43,Spider-Man: Across the Spider-Verse,US
+44,Cinema Paradiso,IT
+44,Cinema Paradiso,FR
+45,Léon: The Professional,FR
+45,Léon: The Professional,US
+46,Casablanca,US
+47,The Intouchables,FR
+48,The Usual Suspects,US
+48,The Usual Suspects,DE
+49,Django Unchained,US
+50,Alien,GB
+50,Alien,US
+51,Rear Window,US
+52,Modern Times,US
+53,Once Upon a Time in the West,IT
+53,Once Upon a Time in the West,US
+54,WALL·E,US
+54,WALL·E,JP
+55,City Lights,US
+56,Apocalypse Now,US
+57,Memento,US
+58,Avengers: Infinity War,US
+58,Avengers: Infinity War,NO
+59,Dune: Part Two,US
+59,Dune: Part Two,CA
+59,Dune: Part Two,AE
+59,Dune: Part Two,HU
+59,Dune: Part Two,IT
+59,Dune: Part Two,NZ
+59,Dune: Part Two,JO
+59,Dune: Part Two,GM
+60,Raiders of the Lost Ark,US
+61,Spider-Man: Into the Spider-Verse,CA
+61,Spider-Man: Into the Spider-Verse,US
+62,The Odyssey,US
+62,The Odyssey,GB
+63,The Lives of Others,DE
+63,The Lives of Others,FR
+64,Sunset Boulevard,US
+65,Witness for the Prosecution,US
+66,Paths of Glory,US
+67,Inglourious Basterds,US
+67,Inglourious Basterds,DE
+68,The Shining,GB
+68,The Shining,US
+69,The Great Dictator,US
+70,Aliens,GB
+70,Aliens,US
+71,High and Low,JP
+72,12th Fail,IN
+73,Avengers: Endgame,US
+74,Good Will Hunting,US
+75,Coco,US
+75,Coco,MX
+76,Toy Story,US
+77,The Dark Knight Rises,US
+77,The Dark Knight Rises,GB
+78,Amadeus,US
+78,Amadeus,FR
+79,Your Name.,JP
+80,3 Idiots,IN
+81,Braveheart,US
+82,Das Boot,XWG
+83,Princess Mononoke,JP
+84,Oldboy,KR
+85,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb,GB
+85,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb,US
+86,American Beauty,US
+87,Capernaum,LB
+87,Capernaum,US
+87,Capernaum,FR
+87,Capernaum,CY
+87,Capernaum,QA
+87,Capernaum,GB
+88,Attack on Titan: The Last Attack,JP
+89,Singin' in the Rain,US
+90,Once Upon a Time in America,IT
+90,Once Upon a Time in America,US
+91,Joker,US
+91,Joker,CA
+91,Joker,AU
+92,Toy Story 3,US
+93,Star Wars: Episode VI - Return of the Jedi,US
+94,Come and See,SUHH
+95,Requiem for a Dream,US
+96,Incendies,CA
+96,Incendies,FR
+97,Ikiru,JP
+98,The Hunt,DK
+98,The Hunt,SE
+98,The Hunt,BE
+98,The Hunt,FR
+99,Eternal Sunshine of the Spotless Mind,US
+100,The Apartment,US
+101,Lawrence of Arabia,GB
+101,Lawrence of Arabia,US
+102,Heat,US
+103,Scarface,US
+104,Reservoir Dogs,US
+105,Up,US
+106,2001: A Space Odyssey,GB
+106,2001: A Space Odyssey,US
+107,Double Indemnity,US
+108,Like Stars on Earth,IN
+109,North by Northwest,US
+110,Full Metal Jacket,GB
+110,Full Metal Jacket,US
+111,I Swear,GB
+112,A Separation,IR
+112,A Separation,FR
+112,A Separation,AU
+113,Die Hard,US
+114,M,DE
+115,Amélie,FR
+115,Amélie,DE
+116,To Kill a Mockingbird,US
+117,Indiana Jones and the Last Crusade,US
+118,Vertigo,US
+119,Citizen Kane,US
+120,The Sting,US
+121,A Clockwork Orange,GB
+121,A Clockwork Orange,US
+122,Metropolis,DE
+123,The Truman Show,US
+124,The Wolf of Wall Street,US
+125,1917,GB
+125,1917,US
+125,1917,IN
+125,1917,ES
+125,1917,CA
+126,Snatch,GB
+126,Snatch,US
+127,Shutter Island,US
+128,Downfall,DE
+128,Downfall,AT
+128,Downfall,IT
+129,L.A. Confidential,US
+130,Green Book,US
+130,Green Book,CN
+131,Dangal,IN
+131,Dangal,US
+132,Bicycle Thieves,IT
+133,Woman in the Dunes,JP
+134,Judgment at Nuremberg,US
+135,Jurassic Park,US
+136,Batman Begins,US
+136,Batman Begins,GB
+137,Oppenheimer,US
+137,Oppenheimer,GB
+138,For a Few Dollars More,IT
+138,For a Few Dollars More,ES
+139,Hamilton,US
+140,There Will Be Blood,US
+141,Some Like It Hot,US
+142,Taxi Driver,US
+143,The Father,GB
+143,The Father,FR
+143,The Father,US
+144,The Sixth Sense,US
+145,The Kid,US
+146,All About Eve,US
+147,Ran,JP
+147,Ran,FR
+148,Casino,FR
+148,Casino,US
+149,The Thing,US
+149,The Thing,CA
+150,No Country for Old Men,US
+151,Prisoners,US
+152,Top Gun: Maverick,US
+153,Kill Bill: Vol. 1,US
+153,Kill Bill: Vol. 1,CN
+154,Pan's Labyrinth,MX
+154,Pan's Labyrinth,ES
+155,Unforgiven,US
+156,A Beautiful Mind,US
+157,Howl's Moving Castle,JP
+157,Howl's Moving Castle,US
+158,The Treasure of the Sierra Madre,US
+159,Finding Nemo,US
+159,Finding Nemo,JP
+160,Klaus,ES
+160,Klaus,GB
+160,Klaus,US
+160,Klaus,AT
+160,Klaus,CA
+160,Klaus,FR
+161,Project Hail Mary,US
+162,Demon Slayer: Kimetsu No Yaiba Infinity Castle,JP
+162,Demon Slayer: Kimetsu No Yaiba Infinity Castle,US
+163,Yojimbo,JP
+164,The Elephant Man,US
+164,The Elephant Man,GB
+165,The Great Escape,US
+166,Monty Python and the Holy Grail,GB
+167,Dial M for Murder,US
+168,The Secret in Their Eyes,AR
+168,The Secret in Their Eyes,ES
+169,Gone with the Wind,US
+170,"Lock, Stock and Two Smoking Barrels",GB
+170,"Lock, Stock and Two Smoking Barrels",US
+171,Catch Me If You Can,US
+171,Catch Me If You Can,CA
+172,Chinatown,US
+173,V for Vendetta,US
+173,V for Vendetta,GB
+173,V for Vendetta,DE
+174,Dead Poets Society,US
+175,Inside Out,US
+176,The Best of Youth,IT
+177,Trainspotting,GB
+177,Trainspotting,US
+178,Harry Potter and the Deathly Hallows: Part 2,GB
+178,Harry Potter and the Deathly Hallows: Part 2,US
+179,"Three Billboards Outside Ebbing, Missouri",GB
+179,"Three Billboards Outside Ebbing, Missouri",US
+180,The Bridge on the River Kwai,GB
+180,The Bridge on the River Kwai,US
+181,Rashomon,JP
+182,Barry Lyndon,GB
+182,Barry Lyndon,US
+183,Ben-Hur,US
+184,The Wild Robot,US
+184,The Wild Robot,JP
+185,Warrior,US
+186,Hacksaw Ridge,US
+187,Ratatouille,US
+188,Mad Max: Fury Road,AU
+188,Mad Max: Fury Road,US
+189,Million Dollar Baby,US
+190,Fargo,GB
+190,Fargo,US
+191,Children of Heaven,IR
+192,My Neighbor Totoro,JP
+193,Gran Torino,DE
+193,Gran Torino,US
+194,12 Years a Slave,GB
+194,12 Years a Slave,US
+195,Raging Bull,US
+196,How to Train Your Dragon,US
+196,How to Train Your Dragon,FR
+196,How to Train Your Dragon,GB
+197,Memories of Murder,KR
+198,The Grand Budapest Hotel,US
+198,The Grand Budapest Hotel,DE
+199,Before Sunrise,US
+199,Before Sunrise,AT
+200,"Monsters, Inc.",US
+201,Blade Runner,US
+201,Blade Runner,GB
+202,Gone Girl,US
+203,Ford v Ferrari,US
+204,Jaws,US
+205,In the Name of the Father,IE
+205,In the Name of the Father,US
+205,In the Name of the Father,GB
+206,Chainsaw Man - The Movie: Reze Arc,JP
+207,Spider-Man: No Way Home,US
+208,Wild Tales,AR
+208,Wild Tales,ES
+208,Wild Tales,FR
+208,Wild Tales,GB
+209,A Silent Voice: The Movie,JP
+210,The Gold Rush,US
+211,Mary and Max,AU
+212,Sherlock Jr.,US
+213,The Wages of Fear,FR
+213,The Wages of Fear,IT
+214,The Deer Hunter,US
+214,The Deer Hunter,GB
+215,Logan,US
+216,Pirates of the Caribbean: The Curse of the Black Pearl,US
+217,Rocky,US
+218,The General,US
+219,Mr. Smith Goes to Washington,US
+220,Tokyo Story,JP
+221,La haine,FR
+222,Maharaja,IN
+223,The Sound of Music,US
+224,Spotlight,US
+225,Jai Bhim,IN
+225,Jai Bhim,US
+226,The Terminator,GB
+226,The Terminator,US
+227,Wild Strawberries,SE
+228,On the Waterfront,US
+229,The Best Years of Our Lives,US
+230,The Third Man,GB
+230,The Third Man,US
+231,The Big Lebowski,GB
+231,The Big Lebowski,US
+232,The Incredibles,US
+233,Hachi: A Dog's Tale,GB
+233,Hachi: A Dog's Tale,US
+234,Before Sunset,FR
+234,Before Sunset,US
+235,The Exorcist,US
+236,The Iron Giant,US
+236,The Iron Giant,CZ
+236,The Iron Giant,GB
+237,Room,IE
+237,Room,CA
+237,Room,GB
+237,Room,US
+238,Hotel Rwanda,US
+238,Hotel Rwanda,GB
+238,Hotel Rwanda,ZA
+239,Platoon,US
+239,Platoon,GB
+240,The Seventh Seal,SE
+241,Rush,GB
+241,Rush,US
+242,Stand by Me,US
+243,The Battle of Algiers,IT
+243,The Battle of Algiers,DZ
+244,The Wizard of Oz,US
+245,My Father and My Son,TR
+246,The Passion of Joan of Arc,FR
+247,Drishyam,IN
+248,Andhadhun,IN
+249,Sita Ramam,IN
