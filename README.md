@@ -67,7 +67,7 @@ In this analysis, I aimed to determine what factors contributed to film populari
 ![A bar chart displaying the number of movies in the top 250 films from each decade](images/top_decades.png)
 
 
-**Key Finding:** 
+**Key Finding:** The 2000s have the largest number of top 250 films at 48, closely followed by the 2010s at 44. Overall, the data corroborates the claim that films only get better over time, as most of the top 250 came out within the last 30 years. Recency bias could be a notable factor, however, because older films are less accessible.
 
 ---
 
@@ -76,7 +76,7 @@ In this analysis, I aimed to determine what factors contributed to film populari
 ![A line graph displaying points from each decade with their average runtimes](images/runtime_vs_decade.png)
 
 
-**Key Finding:** 
+**Key Finding:** Average top 250 film length has gradually increased from 92 minutes in the 1920s to 144 minutes in the 2020s. Their length peaked in the ‘60s at 145 minutes. One reason for this trend is the movie industry's growth, which allows directors to create lengthy, ambitious projects that would have been unviable a century ago.
 
 ---
 
@@ -98,7 +98,7 @@ In this analysis, I aimed to determine what factors contributed to film populari
 <br>
 ![Drill down of 2020s genres](images/2020s.png)
 
-**Key Finding:** 
+**Key Finding:** Genres like Drama, Adventure, Crime, and Animation were consistently within the top 5 most common. Others like sci-Fi, mystery, and biographies were on and off in popularity. This data suggests that filmgoers' preferences have not varied significantly in the past 30 years.
 
 ---
 
@@ -113,7 +113,7 @@ In this analysis, I aimed to determine what factors contributed to film populari
 <br>
 ![Drill down of 1940s interests](images/1940s_interests.png)
 
-**Key Finding:** 
+**Key Finding:** Drama was the most common theme for both decades, but the modern audience prefers action and adventure, while the 1940s audience leaned toward psychological and mystery. The war genre was also popular in the latter decade, likely due to both World Wars being in recent memory or ongoing.
 
 
 ---
@@ -124,7 +124,7 @@ In this analysis, I aimed to determine what factors contributed to film populari
 
 ![Bar graph displaying average gross earnings by content rating](images/gross_content_rating.png)
 
-**Key Finding:** 
+**Key Finding:** G-rated films had the highest average gross earnings at 1.2 billion followed by PG-13 films at 1 billion. Their notable lead could be due to outlier films like Toy Story 3 or Jurassic Park inflating the numbers.
 
 ---
 
@@ -132,7 +132,7 @@ In this analysis, I aimed to determine what factors contributed to film populari
 
 ![Bar graph displaying average rating by genre](images/genre_rating.png)
 
-**Key Finding:** 
+**Key Finding:** Fantasy had the highest-rated films on average with a score of 8.41. However, this score only differed from the lowest-rated genre (sports) by 0.29. Since these are the top 250 films, film scores are no less than 8/10. Consequently, genre may not be relevant to their rankings.
 
 ---
 
@@ -140,7 +140,8 @@ In this analysis, I aimed to determine what factors contributed to film populari
 
 ![A table displaying consensus index and overall audience ratings](images/audience_consensus.png)
 
-**Key Finding:** 
+**Key Finding:** The varied results imply that taste correlation is film-dependent. Films like The Godfather, 12 Angry Men, and Schneider’s list had high audience scores and near-zero low consensus indexes (indicating agreement). Others like Tokyo Story or Life is Beautiful skew towards critics or general watchers, respectively.
+
 
 ---
 
@@ -148,7 +149,7 @@ In this analysis, I aimed to determine what factors contributed to film populari
 
 ![Pie chart displaying movie runtime categories organized by average rating](images/runtime_rating.png)
 
-**Key Finding:** 
+**Key Finding:** Each length category had a roughly equal cut of ratings, suggesting that film runtime had little impact on average audience score. 
 
 ---
 
@@ -158,7 +159,7 @@ In this analysis, I aimed to determine what factors contributed to film populari
 
 ![A card displaying the movie with the highest inflation-adjusted budget](images/top_budget.png)
 
-**Key Finding:** 
+**Key Finding:** Avengers: Infinity War had the highest budget at 463.82 million USD, followed by Avengers: Endgame at 463.38 million, and The Dark Knight Rises at 362.35 million. All three of these movies were superhero blockbusters which likely spent a lot of their budgets on effects work.
 
 ---
 
@@ -166,7 +167,7 @@ In this analysis, I aimed to determine what factors contributed to film populari
 
 ![A scatter plot displaying runtime length compared with average budget](images/runtime_vs_budget.png)
 
-**Key Finding:** 
+**Key Finding:** Runtime and budget are weakly correlated, implying other factors had a stronger influence on the latter.
 
 ---
 
@@ -174,7 +175,7 @@ In this analysis, I aimed to determine what factors contributed to film populari
 
 ![A table displaying film titles, their budget, and their profit ratio](images/profit_ratios.png)
 
-**Key Finding:** 
+**Key Finding:** Budget did not strongly relate to profit ratio. Some films with high budgets had low profit ratios, while others had high profit ratios. The same applied to low-budget films, suggesting that a films' content mattered more than their production resources.
 
 ---
 
@@ -182,7 +183,7 @@ In this analysis, I aimed to determine what factors contributed to film populari
 
 ![A bar chart displaying genres ranked by their average budget](images/budget_by_genre.png)
 
-**Key Finding:** 
+**Key Finding:** Sci-fi and Thriller films had the highest average budgets at 135 million and 80 million, respectively. Both genres require more complex set work, which could explain their higher overall budgets.
 
 ---
 
@@ -192,7 +193,7 @@ In this analysis, I aimed to determine what factors contributed to film populari
 
 ![A card displaying the film with the most spoken languages](images/top_languages.png)
 
-**Key Finding:** 
+**Key Finding:** The exorcist had the most spoken language options at 7. It is closely followed by The Wages of Fear, The Wild Robot, and The Incredibles at 6. These counts could include dubbings of the original films.
 
 ---
 
@@ -200,7 +201,7 @@ In this analysis, I aimed to determine what factors contributed to film populari
 
 ![Bar chart displaying various countries and how many films they were involved in producing](images/top_countries.png)
 
-**Key Finding:** 
+**Key Finding:** The U.S. is the country that was involved with the most top 250 films. However, this graphic can be misleading because it only reflects countries that had notable influence in production. For example, a film created by foreign directors set in America would cite the U.S. as a primary party.
 
 ---
 
@@ -208,7 +209,7 @@ In this analysis, I aimed to determine what factors contributed to film populari
 
 ![Bar chart displaying genres and the number of films they comprise](images/top_genres.png)
 
-**Key Finding:** 
+**Key Finding:** Mystery was the most common genre, followed by Thriller and War. These genres tend to have relatively grounded plots, which can increase their relatability.
 
 ---
 
@@ -216,13 +217,16 @@ In this analysis, I aimed to determine what factors contributed to film populari
 
 ![Pie chart displaying movie runtime categories ranked by percentage of films](images/runtime_ratios.png)
 
-**Key Finding:** 
+**Key Finding:** 24.8% were under 110 minutes of runtime, 42% of films ranged from 110 to 140 minutes, and 33.2% were over 140 minutes. This data places most films in the top 250 around 2 hours in runtime, with about a third noticeably longer.
 
 ---
 
 ## Limitations
 
-1. ** ** — 
+1. **Data is not fully up to date** — The data used is only a snapshot of 2026's rankings, meaning the results presented in this study could become outdated.
+2. **Small Sample Size** - The data only includes 250 films, so meaningful conclusions about all films cannot be extrapolated from this data.
+3. **Missing Data** - Some films did not have information about their budget, gross earnings, content rating, or Metascore.
+4. **Currency Conversion** - Some foreign films had budget and gross earnings in their native currency. While I accounted for this problem, currency conversions may not be full accurate to their release year.
 
 ---
 
